@@ -353,13 +353,13 @@
               "formdata": [
                 {
                   "key": "email",
-                  "value": "testUser.01@example.com",
+                  "value": "",
                   "type": "text",
                   "uuid": "7859f44d-1821-4747-a7a8-b8d18c795265"
                 },
                 {
                   "key": "password",
-                  "value": "wrong123",
+                  "value": "",
                   "type": "text",
                   "uuid": "b66d2dd9-304d-4d2c-8644-3898d6bf3c4a"
                 }
