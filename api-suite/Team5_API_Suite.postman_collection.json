@@ -1,0 +1,421 @@
+{
+  "info": {
+    "_postman_id": "fa875ff1-f270-428f-8348-bd9f8a58c5ad",
+    "name": "Team 5 – API Suite",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "56271501",
+    "_collection_link": "https://go.postman.co/collection/56271501-fa875ff1-f270-428f-8348-bd9f8a58c5ad?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "verifyLogin",
+      "item": [
+        {
+          "name": "TC-API-01 Valid login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "email",
+                  "value": "{{validEmail}}",
+                  "type": "text",
+                  "uuid": "47a28317-de79-4ea8-a800-4f3320723b9a"
+                },
+                {
+                  "key": "password",
+                  "value": "{{validPassword}}",
+                  "type": "text",
+                  "uuid": "c83c0938-f40e-4c98-b9d2-a58f5579b2bb"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/verifyLogin",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "verifyLogin"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-02 Wrong password",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "email",
+                  "value": "{{validEmail}}",
+                  "type": "text",
+                  "uuid": "0cc68da5-32d5-4e61-aafb-fc2e586a7b31"
+                },
+                {
+                  "key": "password",
+                  "value": "Wrong5!pass",
+                  "type": "text",
+                  "uuid": "4f226f18-7046-4e13-aa9c-5e912bde483e"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/verifyLogin",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "verifyLogin"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-03 Unregistered email",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "email",
+                  "value": "never.registered.f1@example.com",
+                  "type": "text",
+                  "uuid": "47a28317-de79-4ea8-a800-4f3320723b9a"
+                },
+                {
+                  "key": "password",
+                  "value": "Test5!pass",
+                  "type": "text",
+                  "uuid": "c83c0938-f40e-4c98-b9d2-a58f5579b2bb"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/verifyLogin",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "verifyLogin"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-04 Email missing",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "password",
+                  "value": "{{validPassword}}",
+                  "type": "text",
+                  "uuid": "c83c0938-f40e-4c98-b9d2-a58f5579b2bb"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/verifyLogin",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "verifyLogin"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-05 DELETE method",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseUrl}}/verifyLogin",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "verifyLogin"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "productsList",
+      "item": [
+        {
+          "name": "TC-API-06 Get all products",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productsList",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productsList"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-07 POST method",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/productsList",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "productsList"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "searchProduct",
+      "item": [
+        {
+          "name": "TC-API-08 Exact term",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "search_product",
+                  "value": "Tshirt",
+                  "type": "text",
+                  "uuid": "8eb91110-8031-42c2-ad9a-2c59920a8d5f"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/searchProduct",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "searchProduct"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-09 Upper-case term",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "search_product",
+                  "value": "TSHIRT",
+                  "type": "text",
+                  "uuid": "1c77e5e3-cb00-4ac5-9033-fb680ad4010b"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/searchProduct",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "searchProduct"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-10 Partial term",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "search_product",
+                  "value": "shirt",
+                  "type": "text",
+                  "uuid": "2c72de48-175e-4147-ad10-28e97f18d26a"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/searchProduct",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "searchProduct"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-11 No-match term",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "search_product",
+                  "value": "zzqx123",
+                  "type": "text",
+                  "uuid": "fef5e3c2-832b-4c2d-a05a-edfb835f3bf2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/searchProduct",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "searchProduct"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "TC-API-12 Parameter missing",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{baseUrl}}/searchProduct",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "searchProduct"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Setup & Cleanup",
+      "item": [
+        {
+          "name": "deleteAccount",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "email",
+                  "value": "testUser.01@example.com",
+                  "type": "text",
+                  "uuid": "7859f44d-1821-4747-a7a8-b8d18c795265"
+                },
+                {
+                  "key": "password",
+                  "value": "wrong123",
+                  "type": "text",
+                  "uuid": "b66d2dd9-304d-4d2c-8644-3898d6bf3c4a"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{baseUrl}}/deleteAccount",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "deleteAccount"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": ""
+    },
+    {
+      "key": "validEmail",
+      "value": ""
+    },
+    {
+      "key": "validPassword",
+      "value": ""
+    }
+  ]
+}
